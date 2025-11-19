@@ -1,0 +1,13 @@
+train: ./train/images
+val: ./valid/images
+test: ./test/images
+
+nc: 3
+names: ['Belum Matang', 'Matang', 'TerlaluMatang']
+
+roboflow:
+  workspace: abin-l9vol
+  project: tingkat-kematangan-kelapa-sawit
+  version: 7
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/abin-l9vol/tingkat-kematangan-kelapa-sawit/dataset/7
